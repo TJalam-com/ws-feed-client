@@ -1,0 +1,18 @@
+{
+  "name": "ws-feed-client",
+  "version": "0.1.0",
+  "description": "Reconnecting WebSocket client for market data feeds: watchdog for silent dead connections, capped backoff with jitter, resync after every reconnect. Zero dependencies.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test test/*.test.mjs"
+  },
+  "keywords": ["websocket", "market-data", "trading", "reconnect", "crypto", "exchange", "fintech"],
+  "author": "TJ Alam (https://tjalam.com)",
+  "homepage": "https://tjalam.com/blog/real-time-market-data-websockets-guide",
+  "license": "MIT",
+  "engines": { "node": ">=22" }
+}
